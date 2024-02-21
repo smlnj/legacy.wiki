@@ -4,6 +4,8 @@ The 110.99.5 release is planned for mid to late February 2024.
 
 ## Issues
 
+* [Issue #194](https://github.com/smlnj/legacy/issues/194): Incorrect formatting of real number
+
 * ~~[Issue #280](https://github.com/smlnj/legacy/issues/280): Support forward-slash ("/") as a separator in the Windows implementation of `OS.Path`~~
 
 * [Issue #283](https://github.com/smlnj/legacy/issues/283): `TextIO.inputAll` segfaults when reading 980M file
@@ -27,6 +29,11 @@ The 110.99.5 release is planned for mid to late February 2024.
 * ~~[Issue #294](https://github.com/smlnj/legacy/issues/294): Starting SML/NJ on Windows produces unsightly REM lines~~
 
 ## Features and Enhancements
+
+### SML Basis Library
+
+* Replace `real` to `string` conversions with better algorithm; this includes implementing missing features, such as the
+  `EXACT` mode and the missing `IEEEReal` functions.
 
 ### SML/NJ Library
 
