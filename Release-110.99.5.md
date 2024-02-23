@@ -30,6 +30,8 @@ The 110.99.5 release is planned for mid to late February 2024.
 
 * [Issue #297](https://github.com/smlnj/legacy/issues/297): Additional operations for the `MONO_HASH_TABLE` interface
 
+* [Issue #298](https://github.com/smlnj/legacy/issues/298): Incorrect printing of source code in error message
+
 ## Features and Enhancements
 
 ### SML Basis Library
