@@ -36,8 +36,8 @@ The 110.99.5 release is planned for mid to late February 2024.
 
 ### SML Basis Library
 
-* Replace `real` to `string` conversions with better algorithm; this includes implementing missing features, such as the
-  `EXACT` mode and the missing `IEEEReal` functions.
+* ~~Replace `real` to `string` conversions with better algorithm; this includes implementing missing features, such as the
+  `EXACT` mode and the missing `IEEEReal` functions.~~
 
 ### SML/NJ Library
 
