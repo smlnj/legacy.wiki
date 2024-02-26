@@ -1,6 +1,6 @@
 # TODO List for Release 110.99.5
 
-The 110.99.5 release is planned for mid to late February 2024.
+The 110.99.5 release is planned for mid to late February 2024.  Struck out items have been completed.
 
 ## Issues
 
