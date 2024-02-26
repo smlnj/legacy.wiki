@@ -4,7 +4,7 @@ The 110.99.5 release is planned for mid to late February 2024.
 
 ## Issues
 
-* [Issue #194](https://github.com/smlnj/legacy/issues/194): Incorrect formatting of real number
+* ~~[Issue #194](https://github.com/smlnj/legacy/issues/194): Incorrect formatting of real number~~
 
 * ~~[Issue #280](https://github.com/smlnj/legacy/issues/280): Support forward-slash ("/") as a separator in the Windows implementation of `OS.Path`~~
 
