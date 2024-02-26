@@ -8,15 +8,11 @@ The 110.99.5 release is planned for mid to late February 2024.  Struck out items
 
 * [Issue #283](https://github.com/smlnj/legacy/issues/283): `TextIO.inputAll` segfaults when reading 980M file
 
-* [Issue #285](https://github.com/smlnj/legacy/issues/285): Unmatched specification in opaque signature ascription causes uncaught exception
-
 * ~~[Issue #286](https://github.com/smlnj/legacy/issues/286): Get "fgrep is obsolescent" when run 'sml' on Fedora~~
 
 * ~~[Issue #287](https://github.com/smlnj/legacy/issues/287): The word literal `0wx80000000` is incorrectly converted to `0wx7FFFFFFF80000000`~~
 
 * ~~[Issue #288](https://github.com/smlnj/legacy/issues/288): `DynamicArray.subArray` creates array with length bound+1~~
-
-* [Issue #289](https://github.com/smlnj/legacy/issues/289): Uncaught `Bind` exception in compiler with opaque signature matching
 
 * ~~[Issue #290](https://github.com/smlnj/legacy/issues/290): `Random.realRand` returns far smaller value than unity~~
 
