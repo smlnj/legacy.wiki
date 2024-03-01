@@ -6,7 +6,7 @@ The 110.99.5 release is planned for mid to late February 2024.  Struck out items
 
 * ~~[Issue #280](https://github.com/smlnj/legacy/issues/280): Support forward-slash ("/") as a separator in the Windows implementation of `OS.Path`~~
 
-* [Issue #283](https://github.com/smlnj/legacy/issues/283): `TextIO.inputAll` segfaults when reading 980M file
+* ~~[Issue #283](https://github.com/smlnj/legacy/issues/283): `TextIO.inputAll` segfaults when reading 980M file~~
 
 * ~~[Issue #286](https://github.com/smlnj/legacy/issues/286): Get "fgrep is obsolescent" when run 'sml' on Fedora~~
 
