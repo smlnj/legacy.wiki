@@ -2,8 +2,6 @@ The 110.99.6 release is planned for the summer of 2024.  Struck out items have b
 
 ## Issues
 
-* [Issue #285](https://github.com/smlnj/legacy/issues/285): Unmatched specification in opaque signature ascription causes uncaught exception
-
-* [Issue #289](https://github.com/smlnj/legacy/issues/289): Uncaught `Bind` exception in compiler with opaque signature matching
+* [Issue #291](https://github.com/smlnj/legacy/issues/291): Foreign function gives segmentation fault only when called from SML/NJ
 
 ## Features and Enhancements
