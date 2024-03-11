@@ -39,6 +39,6 @@ The 110.99.5 release is planned for mid to late February 2024.  Struck out items
 
 * New parser for JSON
 
-* `JSONDecode` module
+* ~~`JSONDecode` module~~
 
 * Fast integer sets and maps
