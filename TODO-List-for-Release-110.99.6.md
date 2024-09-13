@@ -10,6 +10,8 @@ The 110.99.6 release is planned for the summer of 2024.  Struck out items have b
 
 ## Features and Enhancements
 
+* Enable **macOS** 16 (Sequoia)
+
 ### SML/NJ Library
 
 * Fast integer sets and maps
