@@ -39,6 +39,6 @@ The 110.99.5 release is planned for mid to late February 2024.  Struck out items
 
 ### SML/NJ Library
 
-* New parser for JSON
+* ~~New parser for JSON~~
 
 * ~~`JSONDecode` module~~
