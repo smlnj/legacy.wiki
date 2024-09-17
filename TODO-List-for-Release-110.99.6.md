@@ -12,7 +12,7 @@ The 110.99.6 release is planned for the summer of 2024.  Struck out items have b
 
 * ~~[Issue #315](https://github.com/smlnj/legacy/issues/315): Support macOS 15 Sequoia~~
 
-* [Issue #320](https://github.com/smlnj/legacy/issues/320): `TimeLimit.timeLimit` immediately throws exception on Windows
+* ~~[Issue #320](https://github.com/smlnj/legacy/issues/320): `TimeLimit.timeLimit` immediately throws exception on Windows~~
 
 ### SML/NJ Library
 
