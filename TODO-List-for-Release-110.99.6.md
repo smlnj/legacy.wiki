@@ -10,7 +10,7 @@ The 110.99.6 release is planned for the summer of 2024.  Struck out items have b
 
 * ~~[Issue #314](https://github.com/smlnj/legacy/issues/314): Wrong description of brace syntax in RegExp Library in SML of NJ Library~~
 
-* [Issue #315](https://github.com/smlnj/legacy/issues/315): Support macOS 15 Sequoia
+* ~~[Issue #315](https://github.com/smlnj/legacy/issues/315): Support macOS 15 Sequoia~~
 
 ### SML/NJ Library
 
